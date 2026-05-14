@@ -5,53 +5,56 @@
     <title>Rio Antigo - Bootstrap</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
     <!-- define e insere um favicon no documento HTML -->
     <link href="img/logo-rioantigo-ico.ico" rel="shortcut icon">
-
+    <title>Locais</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <link rel="stylesheet" href="css/meu-estilo-bs.css">
     <!-- versao gratuita do Font Awesome icons-->
-    
     <!-- Bootstrap CSS -->
-    
     <link href="css/meu-estilo-bs.css" rel="stylesheet">
+
+    <script src="https://use.fontawesome.com/releases/v.5.15.3/js/all.js crossorigin="anonymous></script>
 </head>
 
 <body>
 
     <!-- seu codigo comeca aqui -->
 
-    <header>
-        <div>
-            <div>
-                <h1>Histórios do Rio Antigo</h1>
+    <header class="container">
+        <div class="row border-bottom border-primary text-center bg-light">
+            <div class="col">
+                <h1>Histórias do Rio Antigo</h1>
             </div>
         </div>
 
-        <div>
-            <div>
-                <a href="index_bs.html">Início</a>
-                <a href="imagens_bs.html">Imagens</a>            
-                <a href="estorias_bs.html">Estórias</a>
-                <a href="locais_bs.html">Locais</a>
-                <a href="contato_bs.html">Contato</a>
-                <a href="sobre_bs.html">Sobre</a>
-                <a href="../index.html">Index</a>
+        <div class="row mt-4 mb-4 text-center">
+            <div class="col">
+                <a href="index_bs.html" class="btn btn-info btn-lg" role="button">Início</a>
+                <a href="imagens_bs.html" class="btn btn-info btn-lg" role="button">Imagens</a>
+                <a href="estorias_bs.html" class="btn btn-info btn-lg" role="button">Estórias</a>
+                <a href="locais_bs.html" class="btn btn-info btn-lg" role="button">Locais</a>
+                <a href="contato_bs.html" class="btn btn-info btn-lg" role="button">Contato</a>
+                <a href="sobre_bs.html" class="btn btn-info btn-lg" role="button">Sobre</a>
+                <a href="../index.html" class="btn btn-info btn-lg" role="button">Rio Antigo</a>
             </div>
-        </div>        
-  
+        </div>
     </header>
 
-    <main>
+    <main class="container m-2 w-75 mx-auto my-font-family">
 
-        <div>
-            <div>
-                <h2>Locais do Rio Antigo</h2>
+        <div class="row">
+            <div class="col text-center m-0">
+                <h2 class="mt-2 mb-o my-h2">Locais do Rio Antigo</h2>
             </div>
         </div>
 
-        <div>
+        <div class="table-responsive">
 
-            <table>
+            <table class="table table-bordless text-center my-table-hover w-auto my-table-td_first-child my-table-border-bottom my-table-th my-table-image">
 
                 <thead>
                     <tr>
@@ -59,7 +62,7 @@
                         <th>Objetivo</th>
                         <th>Período</th>
                         <th>Imagem</th>
-                        <th><i class="fas fa-search"></i></th>
+                        <th><i class="bi bi-search"></i></th>
                     </tr>
                 </thead>
 
@@ -70,8 +73,8 @@
                         <td>Aterro do Flamengo</td>
                         <td>Complexo de lazer da cidade do Rio de Janeiro.</td>
                         <td>1940</td>
-                        <td><img src="img/aterro-do-flamengo-1940-41.jpg" alt="Aterro do Flamengo" height="70"
-                                width="70">
+                        <td><img src="../img/aterro-do-flamengo-1940-41.jpg" alt="Aterro do Flamengo" height="70"
+                                width="70" class="image-fluid img-thumbnail">
                         </td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalAterroDoFlamengo"
@@ -83,11 +86,12 @@
                     <tr>
                         <!-- colunas -->
                         <td>Flamengo</td>
-                        <td>Bairro conhecido por seu amplo parque de mesmo nome, com locais para piquenique, concertos
+                        <td>Bairro conhecido por seu amplo parque de mesmo nome, com locais para piquenique,
+                            concertos
                             ao ar livre e pistas de corrida ao longo da praia.</td>
                         <td>1940</td>
-                        <td><img src="img/rio-de-janeiro-flamengo-1940.jpg" alt="Bairro Flamengo" height="70" width="70"
-                               >
+                        <td><img src="../img/rio-de-janeiro-flamengo-1940.jpg" alt="Bairro Flamengo" height="70"
+                                width="70" class="image-fluid img-thumbnail">
                         </td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalFlamengo"
@@ -101,8 +105,7 @@
                         <td>Copacabana</td>
                         <td>Famosa pela praia em forma de meia-lua e um dos bairros mais animados do Rio.</td>
                         <td>1940</td>
-                        <td><img src="img/copacabana-1940.jpg" alt="Copacabana" height="70" width="70"
-                               ></td>
+                        <td><img src="../img/copacabana-1940.jpg" alt="Copacabana" height="70" width="70" class="image-fluid img-thumbnail"></td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalCopacabana"
                                 data-toggle="modal" href="#">
@@ -115,8 +118,7 @@
                         <td>Praia de Copacabana</td>
                         <td>Copacabana é uma das praias mais emblemáticas do Brasil.</td>
                         <td>1940</td>
-                        <td><img src="img/praia-copacabana-1940.jpg" alt="Copacabana" height="70" width="70"
-                               ></td>
+                        <td><img src="../img/praia-copacabana-1940.jpg" alt="Copacabana" height="70" width="70" class="image-fluid img-thumbnail"></td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalPraiaCopacabana"
                                 data-toggle="modal" href="#">
@@ -131,8 +133,7 @@
                         <td>A Vista Chinesa é um mirante em estilo chinês localizado no bairro do Alto da Boa Vista.
                         </td>
                         <td>1940</td>
-                        <td><img src="img/vista-chinesa-1940.jpg" alt="Vista Chinesa" height="70" width="70"
-                               ></td>
+                        <td><img src="../img/vista-chinesa-1940.jpg" alt="Vista Chinesa" height="70" width="70" class="image-fluid img-thumbnail"></td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalVistaChinesa"
                                 data-toggle="modal" href="#">
@@ -144,12 +145,13 @@
                     <tr>
                         <!-- colunas -->
                         <td>Central do Brasil</td>
-                        <td>É uma das mais famosas estações de trens do Brasil que até o ano de 1998 se chamava Estação
+                        <td>É uma das mais famosas estações de trens do Brasil que até o ano de 1998 se chamava
+                            Estação
                             Dom
                             Pedro II.</td>
                         <td>1940</td>
-                        <td><img src="img/centra-brasil-1940.jpg" alt="Central do Brasil" height="70" width="70"
-                               ></td>
+                        <td><img src="../img/centra-brasil-1940.jpg" alt="Central do Brasil" height="70" width="70" class="image-fluid img-thumbnail">
+                        </td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalCentralDoBrasil"
                                 data-toggle="modal" href="#">
@@ -163,8 +165,7 @@
                         <td>Senado Federal</td>
                         <td>Antigo Senado Federal localizado no centro do Rio de Janeiro.</td>
                         <td>1940</td>
-                        <td><img src="img/senado-federal.jpg" alt="Senado Federal" height="70" width="70"
-                               >
+                        <td><img src="img/senado-federal.jpg" alt="Senado Federal" height="70" width="70" class="image-fluid img-thumbnail">
                         </td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalSenadoFederal"
@@ -177,11 +178,11 @@
                     <tr>
                         <!-- colunas -->
                         <td>Cinelândia</td>
-                        <td>Nome popular da região do entorno da Praça Floriano, no centro da cidade do Rio de Janeiro.
+                        <td>Nome popular da região do entorno da Praça Floriano, no centro da cidade do Rio de
+                            Janeiro.
                         </td>
                         <td>1940</td>
-                        <td><img src="img/cinelandia.jpg" alt="Cinelândia" height="70" width="70"
-                               ></td>
+                        <td><img src="img/cinelandia.jpg" alt="Cinelândia" height="70" width="70" class="image-fluid img-thumbnail"></td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalCinelandia"
                                 data-toggle="modal" href="#">
@@ -196,8 +197,7 @@
                         <td>O Theatro Municipal do Rio de Janeiro é um dos mais importantes teatros brasileiros.
                             Localiza-se na Cinelândia, centro da cidade do Rio de Janeiro.</td>
                         <td>1940</td>
-                        <td><img src="img/teatro-municipal-rj-1940.jpg" alt="Teatro Municipal" height="70" width="70"
-                               >
+                        <td><img src="../img/teatro-municipal-rj-1940.jpg" alt="Teatro Municipal" height="70" width="70" class="image-fluid img-thumbnail">
                         </td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalTeatroMunicipal"
@@ -213,8 +213,7 @@
                         <td>Localizada na orla do centro do Rio de Janeiro, foi idealizada quando Pereira Passos era
                             prefeito do Rio e Rodrigues Alves presidia o Brasil.</td>
                         <td>1940</td>
-                        <td><img src="img/av-beira-mar.jpg" alt="Av. Beira Mar" height="70" width="70"
-                               ></td>
+                        <td><img src="img/av-beira-mar.jpg" alt="Av. Beira Mar" height="70" width="70"></td>
                         <td>
                             <button type="button" class="btn" role="button" data-target="#modalBeiraMar"
                                 data-toggle="modal" href="#">
@@ -229,11 +228,12 @@
 
     </main>
 
-    <footer class="container">
+    <footer class="container text-center">
         <div class="row border-top border-primary bg-light">
-            <div class="col">
-                <h5 class="text-center">Fontes</h5>
-                <p class="text-justify px-4">Esta página foi montada a partir do trabalho de <a
+            <div class="col-2"></div>
+            <div class="col-8 text-center">
+                <h5>Fontes</h5>
+                <p class="px-4">Esta página foi montada a partir do trabalho de <a
                         href="https://theurbanearth.wordpress.com/2009/02/24/rio-de-janeiro-anos-40/"
                         target="_blank"><span class="font-weight-bold">Cecília Lucchese</span></a>,
                     disponível através do blog
@@ -241,21 +241,31 @@
                             URBAN EARTH - Reflexões de um mundo urbanizado de sua autoria</span></a>
                 </p>
             </div>
+            <div class="col-2"></div>
+        </div>
+        <div class="row bg-light">
+            <div class="col fonte-bold text-primary Copyright">
+                <p>&copy; Copyright Pgm Python</p>
+            </div>
         </div>
     </footer>
 
 
     <!-- modais -->
-    <div class="modal fade" id="modalAterroDoFlamengo" role="dialog" aria-labelledby="Aterro do Flamengo" aria-hidden="true">
+    <div class="modal fade" id="modalAterroDoFlamengo" role="dialog" aria-labelledby="Aterro do Flamengo"
+        aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title my-border-bottom my-color-purple meu-h5-font-size">Aterro do Flamengo</h5>
+                    <h5 class="modal-title my-border-bottom my-color-purple meu-h5-font-size">Aterro do Flamengo
+                    </h5>
                     <button type="button" class="close" data-dismiss="modal">&times;</button>
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        A característica mais marcante do Parque Eduardo Gomes é a diversidade de sua flora, formada, principalmente, por espécies nativas selecionadas por Burle Marx. A riqueza vegetal atrai muitas aves.
+                        A característica mais marcante do Parque Eduardo Gomes é a diversidade de sua flora,
+                        formada, principalmente, por espécies nativas selecionadas por Burle Marx. A riqueza vegetal
+                        atrai muitas aves.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -274,7 +284,8 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        Bairro conhecido por seu amplo parque de mesmo nome, com locais para piquenique, concertos ao ar
+                        Bairro conhecido por seu amplo parque de mesmo nome, com locais para piquenique, concertos
+                        ao ar
                         livre e pistas de corrida.
                     </p>
                 </div>
@@ -294,7 +305,8 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        O reveillon de Copacabana reúne grande público e conta com ampla queima de fogos de artifício, motivo porque é considerado um dos maiores do mundo.
+                        O reveillon de Copacabana reúne grande público e conta com ampla queima de fogos de
+                        artifício, motivo porque é considerado um dos maiores do mundo.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -304,16 +316,19 @@
         </div>
     </div>
 
-    <div class="modal fade" id="modalPraiaCopacabana" role="dialog" aria-labelledby="Praia de Copacabana" aria-hidden="true">
+    <div class="modal fade" id="modalPraiaCopacabana" role="dialog" aria-labelledby="Praia de Copacabana"
+        aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title my-border-bottom my-color-purple meu-h5-font-size">Praia de Copacabana</h5>
+                    <h5 class="modal-title my-border-bottom my-color-purple meu-h5-font-size">Praia de Copacabana
+                    </h5>
                     <button type="button" class="close" data-dismiss="modal">&times;</button>
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        Em razão da projeção internacional como cartão-postal e destino turístico, recebeu, no decorrer dos anos, a alcunha de "princesinha do mar".
+                        Em razão da projeção internacional como cartão-postal e destino turístico, recebeu, no
+                        decorrer dos anos, a alcunha de "princesinha do mar".
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -332,7 +347,8 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        O pagode em estilo oriental foi construído entre 1902 e 1906 e faz referência em homenagem aos chineses que trouxeram o cultivo do chá para o Brasil no início do século XIX.
+                        O pagode em estilo oriental foi construído entre 1902 e 1906 e faz referência em homenagem
+                        aos chineses que trouxeram o cultivo do chá para o Brasil no início do século XIX.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -342,7 +358,8 @@
         </div>
     </div>
 
-    <div class="modal fade" id="modalCentralDoBrasil" role="dialog" aria-labelledby="Central do Brasil" aria-hidden="true">
+    <div class="modal fade" id="modalCentralDoBrasil" role="dialog" aria-labelledby="Central do Brasil"
+        aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
@@ -351,7 +368,8 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        No Século XIX, era a estação inicial da Estrada de Ferro Dom Pedro II, sistema que se estendia até os estados de Minas Gerais e São Paulo.
+                        No Século XIX, era a estação inicial da Estrada de Ferro Dom Pedro II, sistema que se
+                        estendia até os estados de Minas Gerais e São Paulo.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -370,8 +388,9 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        Chamado de Palácio Monroe, abrigou o Senado Federal entre 1925 e 1960, quando foi transferido para Brasília.
-                        Sua primeira sede foi o Palácio do Conde dos Arcos, também localizado no Rio de Janeiro. 
+                        Chamado de Palácio Monroe, abrigou o Senado Federal entre 1925 e 1960, quando foi
+                        transferido para Brasília.
+                        Sua primeira sede foi o Palácio do Conde dos Arcos, também localizado no Rio de Janeiro.
                         Lá funcionou a câmara alta até 1925.
                     </p>
                 </div>
@@ -392,8 +411,11 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        O nome Cinelândia se tornou popular a partir dos anos 30. Dezenas de teatros, boates, bares e restaurantes instalaram-se na região, tornando-a referência em matéria de diversão popular.
-                        Ainda é palco de manifestações políticas, algumas entre as mais importantes da história do Brasil.
+                        O nome Cinelândia se tornou popular a partir dos anos 30. Dezenas de teatros, boates, bares
+                        e restaurantes instalaram-se na região, tornando-a referência em matéria de diversão
+                        popular.
+                        Ainda é palco de manifestações políticas, algumas entre as mais importantes da história do
+                        Brasil.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -403,7 +425,8 @@
         </div>
     </div>
 
-    <div class="modal fade" id="modalTeatroMunicipal" role="dialog" aria-labelledby="Teatro Municipal" aria-hidden="true">
+    <div class="modal fade" id="modalTeatroMunicipal" role="dialog" aria-labelledby="Teatro Municipal"
+        aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
@@ -412,8 +435,11 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        Foi inaugurado em 14 de julho de 1909 durante a prefeitura de Souza Aguiar, mas sua obra foi iniciada no governo anterior de Pereira Passos, fazendo parte do conjunto arquitetônico das obras de reurbanização do Rio de Janeiro e abertura da Avenida Central.
-                        Apesar do nome, o teatro não pertence ao município, mas está vinculado ao estado do Rio de Janeiro.
+                        Foi inaugurado em 14 de julho de 1909 durante a prefeitura de Souza Aguiar, mas sua obra foi
+                        iniciada no governo anterior de Pereira Passos, fazendo parte do conjunto arquitetônico das
+                        obras de reurbanização do Rio de Janeiro e abertura da Avenida Central.
+                        Apesar do nome, o teatro não pertence ao município, mas está vinculado ao estado do Rio de
+                        Janeiro.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -432,9 +458,13 @@
                 </div>
                 <div class="modal-body">
                     <p class="text-justify">
-                        Foi inaugurada em 1906 durante o auge das modernizações promovidas na cidade e suas obras seguiram até o ano seguinte. 
-                        O primeiro pedaço dessa construção ligava Botafogo até o Obelisco na Avenida Central, hoje Avenida Rio Branco. Em 1907, foi construído o trecho entre o Flamengo e o quinhão que não beirava o mar, à volta do Morro da Viúva, ligando a Praia do Flamengo e Botafogo, trecho este que não estava à margem de praias e foi batizado de “Avenida de Ligação”. 
-                        Em 1917, uma década mais tarde, foi renomeado Oswaldo Cruz.                        
+                        Foi inaugurada em 1906 durante o auge das modernizações promovidas na cidade e suas obras
+                        seguiram até o ano seguinte.
+                        O primeiro pedaço dessa construção ligava Botafogo até o Obelisco na Avenida Central, hoje
+                        Avenida Rio Branco. Em 1907, foi construído o trecho entre o Flamengo e o quinhão que não
+                        beirava o mar, à volta do Morro da Viúva, ligando a Praia do Flamengo e Botafogo, trecho
+                        este que não estava à margem de praias e foi batizado de “Avenida de Ligação”.
+                        Em 1917, uma década mais tarde, foi renomeado Oswaldo Cruz.
                     </p>
                 </div>
                 <div class="modal-footer">
@@ -464,9 +494,15 @@
     <!-- insira este conteudo do Bootstrap aqui, antes do fechamento do "body" -->
     <!-- JavaScript (Opcional) -->
     <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
 
 </body>
 
